@@ -1,0 +1,22 @@
+{
+    "title": "轻流授权配置",
+    "title_en": "QingFlow Authorization",
+    "description": "输入轻流的 MCP 授权码（以 mcp_ 开头），从轻流管理后台获取。",
+    "description_en": "Enter your QingFlow MCP authorization code (starts with mcp_), obtained from the QingFlow admin console.",
+    "docUrl": "https://qingflow.com/help",
+    "docLabel": "如何获取授权码？",
+    "docLabel_en": "How to get authorization code?",
+    "fields": [
+        {
+            "key": "QINGFLOW_CREDENTIAL",
+            "label": "授权码",
+            "label_en": "Authorization Code",
+            "placeholder": "请输入 mcp_ 开头的授权码",
+            "placeholder_en": "Enter your mcp_ authorization code",
+            "type": "password",
+            "required": true,
+            "description": "轻流管理后台 → 个人中心 → 账户信息 → API 授权 → 复制授权码",
+            "description_en": "QingFlow Admin Console → Personal Center → Account Info → API Authorization → Copy code"
+        }
+    ]
+}

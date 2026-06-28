@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "jy-financedata-tool": {
+            "type": "streamableHttp",
+            "url": "https://api.gildata.com/mcp-servers/aidata-assistant-srv-tool?token=${GILDATA_TOKEN}",
+            "timeout": 180000
+        },
+        "jy-financedata-api": {
+            "type": "streamableHttp",
+            "url": "https://api.gildata.com/mcp-servers/aidata-assistant-srv-api?token=${GILDATA_TOKEN}",
+            "timeout": 180000
+        }
+    }
+}
